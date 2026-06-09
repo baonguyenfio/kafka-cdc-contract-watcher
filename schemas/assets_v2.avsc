@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "assets",
+  "namespace": "massdriver",
+  "fields": [
+    {"name": "id",             "type": "string"},
+    {"name": "account_id",     "type": "string"},
+    {"name": "project_id",     "type": "string"},
+    {"name": "name",           "type": "string"},
+    {"name": "size",           "type": "long"},
+    {"name": "status",         "type": "string"},
+    {"name": "inserted_at",    "type": "long"},
+    {"name": "updated_at",     "type": "long"},
+    {"name": "deleted_at",     "type": ["null", "long"], "default": null},
+    {"name": "storage_region", "type": ["null", "string"], "default": null}
+  ]
+}

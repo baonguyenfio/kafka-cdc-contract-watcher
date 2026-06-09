@@ -1,0 +1,12 @@
+source: massdriver
+table: assets
+columns:
+  id:          {type: string,  nullable: false}
+  account_id:  {type: string,  nullable: false}
+  project_id:  {type: string,  nullable: false}
+  name:        {type: string,  nullable: false}
+  size:        {type: int,     nullable: false}
+  status:      {type: string,  nullable: false}
+  inserted_at: {type: long,    nullable: false}
+  updated_at:  {type: long,    nullable: false}
+  deleted_at:  {type: long,    nullable: true}
