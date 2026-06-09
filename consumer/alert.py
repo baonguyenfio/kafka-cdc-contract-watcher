@@ -1,7 +1,7 @@
 """
 Alert on schema drift. Prints a structured report to stdout.
 Slot in a Slack webhook URL via SLACK_WEBHOOK_URL env var to get real Slack alerts
-— same pattern as util/slack.py in the production repo.
+— set SLACK_WEBHOOK_URL env var to route alerts to a Slack channel.
 """
 import os
 import json

@@ -1,7 +1,7 @@
 """
 Schema Registry → dbt staging SELECT skeleton.
-Direct port of reg_to_script.py / dbt_extract_statement_from_topic() from production.
-Given a subject, fetches the latest schema and emits a typed dbt SELECT statement.
+Given a subject, fetches the latest schema from the Schema Registry
+and emits a typed dbt SELECT statement ready to use as a staging model.
 
 Usage:
   python3 -m codegen.reg_to_staging --subject massdriver_wal-value
@@ -46,7 +46,7 @@ def generate(subject: str, version: int | None = None) -> str:
 
     lines = [
         f"-- Auto-generated from Schema Registry: {subject} v{schema_version}",
-        f"-- Source: dbt_extract_statement_from_topic('{subject}')",
+        f"-- Subject: {subject}",
         f"",
         f"raw_{table_name}_events AS (",
         f"    SELECT key, value AS json_data, `offset`",

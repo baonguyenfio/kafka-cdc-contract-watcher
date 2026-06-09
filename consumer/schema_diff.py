@@ -1,8 +1,8 @@
 """
 Diffs two Avro schemas (previous vs current registry version).
 Classifies changes as breaking or additive — same logic as
-check_for_massdriver_schema_changes.py but running on schema objects
-rather than information_schema snapshots.
+Runs the same logic as a daily schema-diff DAG but on schema objects
+rather than information_schema snapshots — making it event-driven.
 """
 from dataclasses import dataclass
 

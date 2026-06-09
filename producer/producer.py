@@ -1,6 +1,6 @@
 """
 Simulates Debezium CDC events for the 'assets' table.
-Mirrors the envelope shape of kafka_dsp_massdriver_production_wal:
+Publishes Debezium-style WAL events in the standard CDC envelope:
   { op: c/u/d, before: {...}, after: {...}, source: { table: 'assets', ts_ms: ... } }
 """
 import json
